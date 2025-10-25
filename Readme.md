@@ -1,1 +1,1 @@
-# Mój pierwszy projekt zarządzany przez Git
+# To jest moja lokalna zmiana
